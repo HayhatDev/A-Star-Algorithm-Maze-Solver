@@ -1,0 +1,34 @@
+# How to Run the A* Maze Solver
+
+## 1. Open the World in Webots
+- Launch Webots.
+- Go to `File` → `Open World...`
+- Select `worlds/maze_world.wbt`.
+
+## 2. Check Robot Settings
+- In the Scene Tree, select the robot (E-puck).
+- Make sure:
+  - `DEF` = `robot`
+  - `supervisor` = `TRUE`
+  - `controller` = `maze_solver`
+
+## 3. Run the Simulation
+- Press the **Run** button (▶️).
+
+## 4. Watch the Console
+- The maze, path, and progress will be printed in the Webots Console (bottom panel).
+
+---
+
+## ⚠️ Common Issues & Quick Fixes
+
+### Robot doesn't move
+- Set `supervisor = TRUE` on the robot.
+- Make sure the controller is set to `maze_solver`.
+
+### Walls don't appear
+- Restart the simulation.
+- Check the Console for errors.
+
+### Robot moves erratically
+- Reduce `FORWARD_SPEED` or increase `POSITION_TOLERANCE` in the code.

@@ -1,0 +1,42 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+  info [
+    "E-puck A* maze solver."
+    "A random, perfect (single-solution) maze is generated procedurally by the Supervisor controller on every run."
+  ]
+  title "E-puck A* Maze Solver"
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation 0.5773502691896258 -0.5773502691896258 -0.5773502691896258 4.188785307179587
+  position 2.356962216841322e-05 2.356968881504031e-05 22.951789019915882
+  followType "None"
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 12 12
+  floorAppearance PBRAppearance {
+    baseColor 0.92 0.92 0.9
+    roughness 1
+    metalness 0
+  }
+  wallHeight 0.05
+}
+DEF robot E-puck {
+  translation -5 -5 0
+  controller "maze_solver"
+  supervisor TRUE
+  turretSlot [
+    GPS {
+    }
+  ]
+}
