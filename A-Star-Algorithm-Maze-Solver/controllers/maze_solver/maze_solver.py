@@ -1,5 +1,3 @@
-
-
 import heapq
 import math
 import random
