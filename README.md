@@ -42,6 +42,7 @@ A-Star-Algorithm-Maze-Solver/
 │ └── maze_solver.py
 ├── worlds/
 │ └── maze_world.wbt
+└── How To Run.txt
 
 
 ---
@@ -129,6 +130,7 @@ A-Star-Algorithm-Maze-Solver/
 │ └── maze_solver.py
 ├── worlds/
 │ └── maze_world.wbt
+└── How To Run.txt
 
 
 
