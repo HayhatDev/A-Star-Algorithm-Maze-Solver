@@ -74,8 +74,6 @@ A-Star-Algorithm-Maze-Solver/
 [maze_solver] Reached cell (10, 10) (26/26)
 [maze_solver] Goal reached! Maze solved.
 
-text
-
 ---
 
 ### 🎥 Demo Video
