@@ -78,8 +78,8 @@ A-Star-Algorithm-Maze-Solver/
 ---
 
 ### 🎥 Demo Video
-[Link to video (coming soon)]
-
+[[Click Here]
+](https://youtu.be/kxTI_WZKSds)
 ---
 
 ### 👨‍💻 Author
@@ -167,8 +167,8 @@ A-Star-Algorithm-Maze-Solver/
 ---
 
 ### 🎥 فيديو توضيحي
-[رابط الفيديو (قريباً)]
-
+[[اضغط هنا]
+](https://youtu.be/kxTI_WZKSds)
 ---
 
 ### 👨‍💻 المؤلف
